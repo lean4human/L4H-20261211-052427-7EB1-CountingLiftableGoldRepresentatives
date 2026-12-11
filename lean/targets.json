@@ -24,6 +24,30 @@
           "value": "对每个 Gold 置换，判定其两侧线性等价类中的哪些约化多项式可提升，并给出其个数的精确秩公式。"
         }
       },
+      "review": {
+        "boundary_cases": "The lower bound and parity give dimension at least three for the main proposition. The even-dimensional class has zero permutation lifts by the common factor three in the Gold exponent and the group order. All field points including zero enter the derivative test. Only nonzero field points enter the output invertibility test.",
+        "correspondence": {
+          "conclusion": "The first conjunct asks for a polynomial to be liftable exactly when all derivative-row evaluations on the output coefficients are nonzero. The second part requires a positive stabilizer count and the integer equality expressing the exact number of distinct liftable representatives.",
+          "correspondence": "The source permits both sides of the class action. The frozen encoding traverses every invertible input tuple and all output tuples, with the nonzero-input evaluation rows enforcing output invertibility in the rank count. Polynomial equality determines what is counted.",
+          "definitions": "A class member comes from a Gold power by two independently invertible binary-linear maps. Each member has one reduced polynomial. For residue permutations, the lifting criterion translates the Galois ring question to the absence of a finite-field root of the formal derivative.",
+          "hypotheses": "The field is any finite field of characteristic two and cardinality two to the dimension. The dimension is odd and at least two, and the Gold parameter is positive and coprime to the dimension. The odd restriction selects the permutation case of the original Gold definition.",
+          "reviewer": "site-review-xGtGdf_GCGEy3RTFXAvBLcYya75ESesEvT5xn-7WEE0",
+          "scope": "The original authors ask the distribution and counting question. The rank formula specifies a finite, explicitly evaluable answer in the frozen target. The cited input-change theorem provides the published starting point, and the exact two-sided count is the present proof obligation.",
+          "source_statement": "Section Eight, page twenty-three, of version three asks for the distribution of liftable representatives in a Gold equivalence class and points to counting them. The two-sided class is defined on page three."
+        },
+        "dependencies": "The field-side meaning of lifting uses Theorems Two dot One and Two dot Two. Unique reduced interpolation and linearized representation are stated in Section One. The requested count additionally uses ranks, inclusion and exclusion, and the multiplicity of the two-sided action.",
+        "domains": "Coordinates and matrix ranks are taken over the full finite field. The class maps are linear over its binary subfield. Selected constraints are finite subsets with separate tags, and their signed contributions are added in the integers.",
+        "evidence": {
+          "audit_sha256": "f00a8c8cc8f0367e22a6fe1f472ee28cf5dee92b4352bb9fb5a25206f835560f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "182e5653e6a031c09ca3f91f97a7a5f5cfab20329427e915d501a481f36f59c0"
+        },
+        "nonvacuity": "The identity input and output are represented by linearized tuples. The identity input satisfies the stabilizer condition and makes the denominator positive. The target allows the count of liftable representatives to be zero.",
+        "preparer": "site-publication-2a36f936620293b74b848a78aa762a1fd9355d55",
+        "reviewer": "site-review-xGtGdf_GCGEy3RTFXAvBLcYya75ESesEvT5xn-7WEE0",
+        "source_sha256": "ed3d6f335557bc8327c3966e6622c83c78e5f6136129318602cfd9ec2e3c230a",
+        "target_digest": "bcd3f6ae9de1721f09d5f8d377a1aa91c049249c98883189cd4ee89a1a963fec"
+      },
       "source": {
         "authors": [
           "Daniele Bartoli",
@@ -35,7 +59,7 @@
         "revision": "2a36f936620293b74b848a78aa762a1fd9355d55",
         "sha256": "ed3d6f335557bc8327c3966e6622c83c78e5f6136129318602cfd9ec2e3c230a"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bcd3f6ae9de1721f09d5f8d377a1aa91c049249c98883189cd4ee89a1a963fec"
     }
   }
