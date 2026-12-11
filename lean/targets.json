@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-052427-7EB1-CountingLiftableGoldRepresentatives",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each Gold linear equivalence class in the stated range, determine which reduced representatives are liftable and how many distinct reduced polynomials are liftable.\n\nUse the unique linearized expressions $A_a(x)=\\sum_{j=0}^{m-1}a_jx^{2^j}$ and $B_b(x)=\\sum_{j=0}^{m-1}b_jx^{2^j}$. Let $\\mathcal I\\subseteq K^m$ be the set of coefficient tuples $a$ for which $A_a$ is bijective and put $H_a=G_s\\circ A_a$. For $a\\in\\mathcal I$, define rows in $K^m$ by\n$$\n\\ell_{a,x,j}=\\sum_{y\\in K} H_a(y)^{2^j}(x-y)^{q-2}\\quad(x\\in K),\\qquad\ne_{z,j}=z^{2^j}\\quad(z\\in K^\\times),\\qquad 0\\le j<m.\n$$\nFor $a,b\\in\\mathcal I$, establish that the reduced representative of $B_b\\circ H_a$ is liftable exactly when $\\sum_{j=0}^{m-1}\\ell_{a,x,j}b_j\\ne 0$ for every $x\\in K$.\n\nLet $S$ range over subsets of the disjoint union $K\\sqcup K^\\times$. Write $r_a(S)$ for the dimension over $K$ of the span of the selected rows, taking $\\ell_{a,x}$ from the first copy and $e_z$ from the second. Let $D$ count those $a\\in\\mathcal I$ for which, for every $x,y,z\\in K$, the relation $H_a(x)+H_a(y)=H_a(z)$ implies $G_s(x)+G_s(y)=G_s(z)$. Prove that $D>0$ and that the requested number $N_{m,s}$ satisfies\n$$\nN_{m,s}=\\frac{1}{D}\\sum_{a\\in\\mathcal I}\n      \\sum_{S\\subseteq K\\sqcup K^\\times}(-1)^{|S|}q^{m-r_a(S)}.\n$$\nHere $D$ is the number of pairs of invertible linear maps that fix the Gold function under the two-sided action.",
+          "title": "Counting liftable representatives in a Gold linear equivalence class",
+          "value": "For every Gold permutation, identify the liftable reduced polynomials in its two-sided linear equivalence class and give an exact rank formula for their number."
+        },
+        "zh": {
+          "statement": "在给定范围内，对每个 Gold 线性等价类，确定哪些约化代表可提升，并求不同的可提升约化多项式的个数。\n\n使用唯一的线性化多项式表达式 $A_a(x)=\\sum_{j=0}^{m-1}a_jx^{2^j}$ 和 $B_b(x)=\\sum_{j=0}^{m-1}b_jx^{2^j}$。记 $\\mathcal I\\subseteq K^m$ 为使 $A_a$ 双射的系数元组集合，令 $H_a=G_s\\circ A_a$。对每个 $a\\in\\mathcal I$，在 $K^m$ 中定义行向量\n$$\n\\ell_{a,x,j}=\\sum_{y\\in K} H_a(y)^{2^j}(x-y)^{q-2}\\quad(x\\in K),\\qquad\ne_{z,j}=z^{2^j}\\quad(z\\in K^\\times),\\qquad 0\\le j<m.\n$$\n对任意 $a,b\\in\\mathcal I$，证明 $B_b\\circ H_a$ 的约化代表可提升，当且仅当对每个 $x\\in K$ 都有 $\\sum_{j=0}^{m-1}\\ell_{a,x,j}b_j\\ne 0$。\n\n令 $S$ 遍历不交并 $K\\sqcup K^\\times$ 的子集。第一部分的指标 $x$ 选取行 $\\ell_{a,x}$，第二部分的指标 $z$ 选取行 $e_z$。记 $r_a(S)$ 为由所选行张成的 $K$ 线性空间的维数。令 $D$ 为满足如下条件的 $a\\in\\mathcal I$ 的个数。对任意 $x,y,z\\in K$，若 $H_a(x)+H_a(y)=H_a(z)$，则 $G_s(x)+G_s(y)=G_s(z)$。证明 $D>0$，并证明所求个数 $N_{m,s}$ 满足\n$$\nN_{m,s}=\\frac{1}{D}\\sum_{a\\in\\mathcal I}\n      \\sum_{S\\subseteq K\\sqcup K^\\times}(-1)^{|S|}q^{m-r_a(S)}.\n$$\n其中 $D$ 是在两侧作用下固定 Gold 函数的可逆线性映射对的个数。",
+          "title": "Gold 线性等价类中可提升约化代表的计数",
+          "value": "对每个 Gold 置换，判定其两侧线性等价类中的哪些约化多项式可提升，并给出其个数的精确秩公式。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daniele Bartoli",
+          "Pantelimon Stănică"
+        ],
+        "locator": "Daniele Bartoli and Pantelimon Stănică, arXiv version three, Section Eight, page twenty-three, final paragraph before the acknowledgments. 第三版第八节第二十三页，致谢前的最后一段。",
+        "path": "README.md",
+        "prior_credit": "Bartoli and Stănică pose the question and prove the input-change criterion. They use Rønjom and Sandrib’s Galois-ring lifting criterion. The rank formula in this formal target uses finite-field interpolation and inclusion–exclusion. Bartoli 与 Stănică 提出问题并证明输入变换的判据。他们使用 Rønjom 与 Sandrib 的伽罗瓦环提升判据。本形式化目标采用有限域插值与容斥得到的秩公式。",
+        "revision": "2a36f936620293b74b848a78aa762a1fd9355d55",
+        "sha256": "ed3d6f335557bc8327c3966e6622c83c78e5f6136129318602cfd9ec2e3c230a"
+      },
+      "state": "preparing",
+      "target_digest": "bcd3f6ae9de1721f09d5f8d377a1aa91c049249c98883189cd4ee89a1a963fec"
+    }
+  }
 }
